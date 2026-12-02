@@ -1,0 +1,132 @@
+{
+  "_source": "No source PDF for this date — assembled automatically by the website's Generate button from this date's own call-logs.json, cloop.json, tasks.json and leave.json (see each file's own _source for provenance). Built by deterministic rules in api/generate/report.py's build_overview_json, not a manual judgement pass; the cross-checks it runs (call-logs summary vs grandTotal, cloop emailsHandledYesterday per-agent totals) are documented in that function's own docstring.",
+  "report": {
+    "number": 368,
+    "date": "2026-12-02",
+    "weekday": "Wednesday",
+    "title": "Daily Operations Report - 2nd December 2026"
+  },
+  "criticalTasks": {
+    "streaks": [
+      {
+        "name": "Crace",
+        "days": 1,
+        "onHalt": true,
+        "_carriedForward": true
+      },
+      {
+        "name": "Denman",
+        "days": 109,
+        "onHalt": true,
+        "longest": true,
+        "_carriedForward": true
+      },
+      {
+        "name": "Lyneham",
+        "days": 0,
+        "onHalt": true,
+        "_carriedForward": true
+      },
+      {
+        "name": "PST",
+        "days": 2,
+        "onHalt": false
+      },
+      {
+        "name": "Finance",
+        "days": 0,
+        "onHalt": false
+      }
+    ],
+    "longestStreak": {
+      "name": "Denman",
+      "days": 109,
+      "startDate": "2026-01-13"
+    },
+    "checklists": [
+      {
+        "name": "PST",
+        "completionPct": 100
+      },
+      {
+        "name": "Finance",
+        "completionPct": 88,
+        "incompleteCount": 1,
+        "incompleteExample": "Best Practice Online Medicare Claim"
+      }
+    ]
+  },
+  "callLogs": {
+    "totalInbound": 278,
+    "accepted": 244,
+    "acceptedPct": 88,
+    "missed": 34,
+    "missedPct": 12,
+    "totalOutbound": 170,
+    "topInboundAgent": {
+      "name": "Rebecca Quinn",
+      "calls": 36
+    },
+    "queueBreakdown": [
+      {
+        "queue": "Appointments",
+        "accepted": 154,
+        "missed": 12
+      },
+      {
+        "queue": "General Enquiries",
+        "accepted": 85,
+        "missed": 22
+      },
+      {
+        "queue": "Health Professionals",
+        "accepted": 0,
+        "missed": 0
+      },
+      {
+        "queue": "Canberra Vasectomy",
+        "accepted": 2,
+        "missed": 0
+      }
+    ]
+  },
+  "_topInboundAgentNote": "Rebecca Quinn tops the inboundByStaff table this date (36 calls). No PDF exists for this date to cross-check against.",
+  "_callLogsNote": "summary vs grandTotal carries a gap of 3 this date (summary: 244 accepted/34 missed, grandTotal: 241 accepted/34 missed) — likely one or more direct-line/individual-extension calls outside the four named queues, same quirk type documented on earlier dates, not a new anomaly.",
+  "cloop": {
+    "inQueue": 23,
+    "oldestDays": 9.02,
+    "contactsQueuedYesterday": 72,
+    "emailsHandledYesterday": 90,
+    "totalOverallCases": 12655,
+    "totalInProgress": 180,
+    "totalOpenCases": 37
+  },
+  "_cloopNote": "Cloop's Real-Time queue total (23) is down from the previous committed date's 27. totalOverallCases/InProgress/OpenCases (12655/180/37) were typed in through the website's Total Cases to Date form, not read from a PDF. emailsHandledYesterday's totals include a known recurring quirk — printed total vs incoming+outbound components doesn't quite add up for: Jasmina Sodolovic (off by 3); Leh Peng Goh (off by 1) (same quirk type seen on earlier dates, not a new anomaly).",
+  "leave": {
+    "weekLabel": "30 November – 4 December 2026",
+    "doctorLinesOnLeave": 3,
+    "staffFullyOnLeave": 1,
+    "staffPartialLeave": 4,
+    "staffPartialLeaveNames": [
+      "Nita Sigdel",
+      "Apurva Pathak",
+      "Rebecca Quinn",
+      "Abbey Freestone"
+    ],
+    "longTerm": [
+      {
+        "name": "Anna Lewis",
+        "note": "Maternity Leave",
+        "from": "2026-01-19",
+        "to": "2027-03-14"
+      },
+      {
+        "name": "Dr Michelle De Jesus",
+        "note": "Maternity Leave",
+        "from": "2026-09-21",
+        "to": "2027-07-02"
+      }
+    ]
+  },
+  "_leaveNote": "As of today (Wednesday), 3 doctors (Roslyn Mackenzie, Somyata Jhorar and Raymond Liu) and 3 staff (Holly Archer, Rebecca Quinn and Abbey Freestone) are on leave; Nita Sigdel and Apurva Pathak are available today. doctorLinesOnLeave (3) counts every Doctor-group person listed this week with at least one leave day. This week's leave grid only lists people with at least one leave day, so these totals aren't directly comparable to a week where the full roster was listed."
+}
