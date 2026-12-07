@@ -16,36 +16,14 @@
       "group": "Doctor",
       "people": [
         {
-          "name": "Krystel Chin",
+          "name": "Roslyn Mackenzie",
           "site": null,
           "status": [
             "leave",
             "leave",
             "leave",
-            "leave",
-            "leave"
-          ]
-        },
-        {
-          "name": "Tracy Fox",
-          "site": null,
-          "status": [
-            "leave",
-            "leave",
-            "leave",
-            "leave",
-            "leave"
-          ]
-        },
-        {
-          "name": "Mano Selvanathan",
-          "site": null,
-          "status": [
-            "leave",
-            "leave",
-            "leave",
-            "leave",
-            "leave"
+            "available",
+            "available"
           ]
         },
         {
@@ -55,7 +33,18 @@
             "leave",
             "leave",
             "leave",
+            "leave",
+            "leave"
+          ]
+        },
+        {
+          "name": "Raymond Liu",
+          "site": null,
+          "status": [
             "available",
+            "leave",
+            "leave",
+            "leave",
             "available"
           ]
         }
@@ -72,40 +61,18 @@
             "leave",
             "leave",
             "leave",
-            "available"
-          ]
-        },
-        {
-          "name": "Indiana Whitford",
-          "site": null,
-          "status": [
-            "leave",
-            "leave",
-            "leave",
-            "leave",
             "leave"
           ]
         },
         {
-          "name": "Frances Doble",
+          "name": "Nita Sigdel",
           "site": null,
           "status": [
-            "available",
             "leave",
+            "available",
             "available",
             "available",
             "available"
-          ]
-        },
-        {
-          "name": "Lilian Brewer",
-          "site": null,
-          "status": [
-            "available",
-            "available",
-            "available",
-            "leave",
-            "leave"
           ]
         },
         {
@@ -113,10 +80,32 @@
           "site": null,
           "status": [
             "available",
+            "leave",
+            "available",
+            "available",
+            "available"
+          ]
+        },
+        {
+          "name": "Rebecca Quinn",
+          "site": null,
+          "status": [
             "available",
             "available",
             "leave",
-            "leave"
+            "leave",
+            "available"
+          ]
+        },
+        {
+          "name": "Abbey Freestone",
+          "site": null,
+          "status": [
+            "available",
+            "available",
+            "leave",
+            "leave",
+            "available"
           ]
         }
       ]
