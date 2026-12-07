@@ -93,10 +93,23 @@ def run(payload):
     week_start = d - timedelta(days=d.weekday())  # Monday
     week_end = week_start + timedelta(days=4)  # Friday
 
+    # Anchor the file to the Monday of the week it describes, not to whichever
+    # day it happened to be saved on. The grid is always saved under the
+    # browser's own "today" with no way to pick a different date, so a save
+    # made any day Tue-Fri would otherwise land under a date report.py's
+    # carry-forward search (api/generate/report.py's find_prev, which only
+    # looks strictly BEFORE a target date) can't see when Monday's own report
+    # gets generated — that's the exact "looks like a new working week" bug
+    # this project has hit (and manually backfilled) more than once. Saving
+    # under week_start instead means Monday's build_leave_json finds this file
+    # as an exact "existing" match every time, regardless of which weekday it
+    # was actually typed in on.
+    save_date = week_start.isoformat()
+
     result = {
         "_source": "Entered directly through the Report Checklist page's Staff & Drs Leave weekly grid, saved straight from the website — no screenshot or PDF for this date.",
-        "reportTitle": ordinal_date_title(date),
-        "reportDate": date,
+        "reportTitle": ordinal_date_title(save_date),
+        "reportDate": save_date,
         "weekStart": week_start.isoformat(),
         "weekEnd": week_end.isoformat(),
         "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
@@ -109,8 +122,8 @@ def run(payload):
         ],
     }
     body = json.dumps(result, ensure_ascii=False, indent=2)
-    path = f"assets/data/reports/{date}/leave.json"
-    message = f"Add leave.json for {date} (typed weekly grid, via website)"
+    path = f"assets/data/reports/{save_date}/leave.json"
+    message = f"Add leave.json for {save_date} (typed weekly grid, via website)"
 
     # The daily branch is the source of truth every other data file in this
     # project goes through — a failure here is a hard failure, not reported
@@ -123,11 +136,11 @@ def run(payload):
     except Exception as e:  # noqa: BLE001 - the daily-branch commit above already succeeded; don't lose that
         main_error = str(e)
 
-    manifest_errors = add_date_to_manifest(date, github_token)
+    manifest_errors = add_date_to_manifest(save_date, github_token)
 
     return {
         "ok": True,
-        "date": date,
+        "date": save_date,
         "relativePath": path,
         "weekStart": result["weekStart"],
         "weekEnd": result["weekEnd"],
