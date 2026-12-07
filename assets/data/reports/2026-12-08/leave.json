@@ -1,5 +1,5 @@
 {
-  "_source": "Entered directly through the Report Checklist page's Staff & Drs Leave weekly grid, saved straight from the website — no screenshot or PDF for this date.",
+  "_source": "Entered directly through the Report Checklist page's Staff & Drs Leave weekly grid, saved straight from the website — no screenshot or PDF for this date. Saved on Tuesday 8 Dec (the save logic at the time used the browser's own \"today\", with no way to pick a different date), describing the work week that actually starts Monday 7 Dec — see assets/data/reports/2026-12-07/leave.json, backfilled with this same grid so Monday's own eventual report finds its week's data directly. The save logic has since been fixed to anchor to the week's own Monday automatically, so this shouldn't recur.",
   "reportTitle": "Daily Operations Report - 8th December 2026",
   "reportDate": "2026-12-08",
   "weekStart": "2026-12-07",
