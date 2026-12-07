@@ -178,12 +178,15 @@ function saveEntry(category, dateIso, entry, allowMultiple) {
   entries.push(entry);
   try {
     localStorage.setItem(entriesStorageKey(category, dateIso), JSON.stringify(entries));
+    return true;
   } catch {
-    // localStorage can be unavailable (private browsing, quota) — the upload
-    // itself already succeeded, so just skip persisting the readiness tick
-    // rather than failing the whole upload over it.
+    // localStorage can be unavailable (private browsing) or full (quota) —
+    // either way the readiness tick this was meant to persist doesn't exist,
+    // so the caller needs to know rather than assuming it worked (see
+    // handleFiles, which surfaces this back to the user instead of quietly
+    // logging "ready to generate" for an entry that was never actually saved).
+    return false;
   }
-  return entries;
 }
 
 // The Cloop "Total Cases to Date" status is explicitly not a file (Cloop has
@@ -207,6 +210,37 @@ function saveStatusValue(category, dateIso, value) {
   } catch {
     // see saveEntry's own note — not fatal, just means the tick won't persist.
   }
+}
+
+// Call Logs/Cloop entries are bucketed by calendar day (entriesStorageKey/
+// statusStorageKey) and each one holds a full CSV's text — but nothing ever
+// cleared a day's bucket out once that day was done, even after its report
+// was generated and committed to GitHub. Weeks of daily use this way fills
+// the browser's storage quota, and a write that then fails is swallowed
+// (see saveEntry's own note), so the upload log kept showing "ready to
+// generate" for entries that silently never saved. Sweeping every day but
+// today out on each page load keeps this from building up again — once a
+// day is done or abandoned there's nothing in its bucket this page still
+// needs; the committed JSON in the repo is the real record from then on.
+function pruneOldChecklistEntries() {
+  const today = todayISOInCanberra();
+  const pattern = /^dr-checklist-(?:call-logs|cloop)-(?:status-)?(\d{4}-\d{2}-\d{2})$/;
+  let keys;
+  try {
+    keys = Object.keys(localStorage);
+  } catch {
+    return;
+  }
+  keys.forEach((key) => {
+    const match = key.match(pattern);
+    if (match && match[1] !== today) {
+      try {
+        localStorage.removeItem(key);
+      } catch {
+        // nothing more to do if removal itself fails
+      }
+    }
+  });
 }
 
 function formatSydneyTime(isoTimestamp) {
@@ -711,11 +745,18 @@ async function handleFiles(el, cat, state, files, readinessEl) {
     state.log.unshift({ ok: true, filename: file.name, subtypeFullLabel: validation.subtypeFullLabel });
     if (readinessEl && validation.subtypeKey) {
       const subtypeConfig = cat.readiness.subtypes.find((s) => s.key === validation.subtypeKey);
-      saveEntry(
+      const saved = saveEntry(
         cat.key, todayISOInCanberra(),
         { subtypeKey: validation.subtypeKey, originalName: file.name, content: validation.text, at: new Date().toISOString() },
         subtypeConfig && subtypeConfig.multiple,
       );
+      // The row just unshifted above claimed "ready to generate" before we
+      // knew whether the save actually landed — correct it now rather than
+      // leaving a false positive: a quota-full browser is exactly how this
+      // showed up before (see pruneOldChecklistEntries's own note).
+      if (!saved) {
+        state.log[0] = { ok: false, filename: file.name, error: "parsed OK, but this browser's storage is full so it couldn't be saved here — reload this page (old days are now cleared automatically) and try again" };
+      }
       renderReadinessForCategory(readinessEl, cat);
     }
     renderUploadBlock(el, cat, state, readinessEl);
@@ -948,6 +989,17 @@ function renderGenerateSection(container) {
       });
       const body = await res.json().catch(() => ({}));
       if (!res.ok || !body.ok) throw new Error(body.error || `request failed (${res.status})`);
+      // These CSVs are now committed to GitHub — this browser's own copy of
+      // them (today's bucket) has no further use and would otherwise just
+      // sit there growing the next day's storage quota pressure for nothing
+      // (see pruneOldChecklistEntries's own note on why that matters).
+      try {
+        localStorage.removeItem(entriesStorageKey('call-logs', today));
+        localStorage.removeItem(entriesStorageKey('cloop', today));
+        localStorage.removeItem(statusStorageKey('cloop', today));
+      } catch {
+        // not fatal — pruneOldChecklistEntries will catch it on a later load anyway.
+      }
       renderDialogDone(dialog, body, body.date);
     } catch (err) {
       renderDialogError(dialog, err.message || String(err));
@@ -965,6 +1017,8 @@ export async function renderChecklist(container) {
   dialog.id = 'generateDialog';
   dialog.className = 'dr-generate-dialog';
   document.body.appendChild(dialog);
+
+  pruneOldChecklistEntries();
 
   container.innerHTML = `
     <div id="uploadSection"></div>
