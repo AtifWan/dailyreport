@@ -1,0 +1,192 @@
+{
+  "reportDate": "2026-12-10",
+  "realTimeQueues": [
+    {
+      "queue": "Requests",
+      "inQueue": 17,
+      "oldestDays": 6.94
+    },
+    {
+      "queue": "Documents",
+      "inQueue": 2,
+      "oldestDays": 0.3
+    },
+    {
+      "queue": "Medico-legal",
+      "inQueue": 4,
+      "oldestDays": 0.74
+    },
+    {
+      "queue": "Practice Finance",
+      "inQueue": 1,
+      "oldestDays": 2.99
+    },
+    {
+      "queue": "Unassigned",
+      "inQueue": 10,
+      "oldestDays": 0.74
+    },
+    {
+      "queue": "Escalation",
+      "inQueue": 3,
+      "oldestDays": 3.01
+    }
+  ],
+  "realTimeSummary": {
+    "inQueue": 37,
+    "oldestDays": 6.94
+  },
+  "contactsQueuedYesterday": [
+    {
+      "queue": "Documents",
+      "count": 24
+    },
+    {
+      "queue": "Unassigned",
+      "count": 19
+    },
+    {
+      "queue": "Requests",
+      "count": 15
+    },
+    {
+      "queue": "Finance",
+      "count": 12
+    },
+    {
+      "queue": "Medico-legal",
+      "count": 3
+    },
+    {
+      "queue": "File Transfer",
+      "count": 1
+    },
+    {
+      "queue": "Practice Finance",
+      "count": 1
+    }
+  ],
+  "contactsQueuedTenDayTrend": {
+    "totals": [
+      107,
+      69,
+      46,
+      79,
+      75,
+      72,
+      47,
+      57,
+      104,
+      75
+    ],
+    "labels": [
+      "Wed 25 Nov",
+      "Thu 26 Nov",
+      "Fri 27 Nov",
+      "Mon 30 Nov",
+      "Tue 1 Dec",
+      "Wed 2 Dec",
+      "Thu 3 Dec",
+      "Fri 4 Dec",
+      "Mon 7 Dec",
+      "Wed 9 Dec"
+    ]
+  },
+  "emailsHandledYesterday": [
+    {
+      "agent": "Chloey Leow",
+      "incoming": 43,
+      "outbound": 13,
+      "total": 56
+    },
+    {
+      "agent": "Jasmina Sodolovic",
+      "incoming": 16,
+      "outbound": 6,
+      "total": 24
+    },
+    {
+      "agent": "Leh Peng Goh",
+      "incoming": 12,
+      "outbound": 0,
+      "total": 12
+    },
+    {
+      "agent": "Emily Pettett",
+      "incoming": 3,
+      "outbound": 0,
+      "total": 4
+    },
+    {
+      "agent": "Ambrosie Brassil",
+      "incoming": 0,
+      "outbound": 0,
+      "total": 0
+    }
+  ],
+  "_historicalDate": "2026-12-09",
+  "_unmatchedAgentNames": [],
+  "totalCasesToDate": {
+    "date": "2026-12-09",
+    "totalOverallCases": 13049,
+    "totalInProgress": 196,
+    "totalOpenCases": 49
+  },
+  "inProgressTenDayTrend": {
+    "labels": [
+      "Thu 26 Nov",
+      "Fri 27 Nov",
+      "Mon 30 Nov",
+      "Tue 1 Dec",
+      "Wed 2 Dec",
+      "Thu 3 Dec",
+      "Fri 4 Dec",
+      "Mon 7 Dec",
+      "Tue 8 Dec",
+      "Thu 10 Dec"
+    ],
+    "totals": [
+      172,
+      163,
+      164,
+      168,
+      171,
+      180,
+      183,
+      192,
+      202,
+      196
+    ]
+  },
+  "openCasesTenDayTrend": {
+    "labels": [
+      "Thu 26 Nov",
+      "Fri 27 Nov",
+      "Mon 30 Nov",
+      "Tue 1 Dec",
+      "Wed 2 Dec",
+      "Thu 3 Dec",
+      "Fri 4 Dec",
+      "Mon 7 Dec",
+      "Tue 8 Dec",
+      "Thu 10 Dec"
+    ],
+    "totals": [
+      29,
+      31,
+      54,
+      49,
+      40,
+      37,
+      46,
+      52,
+      57,
+      49
+    ]
+  },
+  "_source": "Real-Time + two Historical Metrics Reports from Cloop's own raw CSV exports, uploaded directly through the dashboard's Report Checklist page, via scripts/parse_cloop.py. Total Cases to Date has no raw export and was typed in directly on the checklist page.",
+  "reportTitle": "Daily Operations Report - 9th December 2026",
+  "extractedAt": "2026-12-10T09:24:20.203403+11:00",
+  "extractedAtLabel": "9:24 AM, Thursday 10 December 2026",
+  "_extractedAtNote": "No raw Cloop export carries its own exact extraction timestamp, and this file wasn't fetched via SharePoint. This is simply when the Report Checklist's Generate button was run, which may be later than when the files were actually exported from Cloop."
+}
