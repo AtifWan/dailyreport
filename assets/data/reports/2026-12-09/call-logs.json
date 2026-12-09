@@ -1,0 +1,383 @@
+{
+  "reportDate": "2026-12-09",
+  "summary": {
+    "totalInbound": 273,
+    "accepted": 234,
+    "missed": 39,
+    "acceptedPct": 86,
+    "missedPct": 14,
+    "totalOutbound": 0
+  },
+  "queueReport": [
+    {
+      "queue": "Appointments",
+      "accepted": 136,
+      "missed": 16
+    },
+    {
+      "queue": "General Enquiries",
+      "accepted": 94,
+      "missed": 23
+    },
+    {
+      "queue": "Health Professionals",
+      "accepted": 0,
+      "missed": 0
+    },
+    {
+      "queue": "Canberra Vasectomy",
+      "accepted": 1,
+      "missed": 0
+    }
+  ],
+  "grandTotal": {
+    "accepted": 231,
+    "missed": 39
+  },
+  "tenDayTrend": {
+    "accepted": [
+      244,
+      230,
+      197,
+      256,
+      247,
+      244,
+      255,
+      215,
+      315,
+      234
+    ],
+    "missed": [
+      45,
+      12,
+      20,
+      38,
+      26,
+      34,
+      25,
+      29,
+      29,
+      39
+    ],
+    "answerRatePct": [
+      84,
+      95,
+      91,
+      87,
+      90,
+      88,
+      91,
+      88,
+      92,
+      86
+    ],
+    "overallAvgWaitSec": [
+      38,
+      27,
+      36,
+      44,
+      40,
+      34,
+      48,
+      62,
+      42,
+      54
+    ],
+    "labels": [
+      "Wed 25 Nov",
+      "Thu 26 Nov",
+      "Fri 27 Nov",
+      "Mon 30 Nov",
+      "Tue 1 Dec",
+      "Wed 2 Dec",
+      "Thu 3 Dec",
+      "Fri 4 Dec",
+      "Mon 7 Dec",
+      "Wed 9 Dec"
+    ]
+  },
+  "queues": {
+    "Appointments": {
+      "accepted": [
+        135,
+        130,
+        119,
+        156,
+        147,
+        154,
+        160,
+        130,
+        179,
+        136
+      ],
+      "missed": [
+        18,
+        7,
+        11,
+        17,
+        6,
+        12,
+        10,
+        19,
+        12,
+        16
+      ],
+      "avgWaitSec": [
+        35,
+        26,
+        35,
+        45,
+        34,
+        26,
+        45,
+        50,
+        40,
+        48
+      ]
+    },
+    "General Enquiries": {
+      "accepted": [
+        103,
+        97,
+        76,
+        94,
+        99,
+        85,
+        92,
+        84,
+        128,
+        94
+      ],
+      "missed": [
+        26,
+        5,
+        9,
+        21,
+        20,
+        22,
+        15,
+        10,
+        17,
+        23
+      ],
+      "avgWaitSec": [
+        43,
+        28,
+        39,
+        45,
+        48,
+        52,
+        53,
+        81,
+        44,
+        63
+      ]
+    },
+    "Health Professionals": {
+      "accepted": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "missed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "avgWaitSec": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "Canberra Vasectomy": {
+      "accepted": [
+        2,
+        1,
+        1,
+        6,
+        1,
+        2,
+        3,
+        0,
+        2,
+        1
+      ],
+      "missed": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "avgWaitSec": [
+        19,
+        8,
+        25,
+        9,
+        6,
+        22,
+        25,
+        0,
+        8,
+        47
+      ]
+    }
+  },
+  "patientServiceKpi": {
+    "longestCallDurationSec": 687,
+    "longestCallAt": "4:34 PM",
+    "longestCallAgent": "Lucinda Gonzalez",
+    "longestWaitingTimeSec": 667,
+    "longestWaitingAt": "1:06 PM",
+    "avgCallHandlingSec": 158
+  },
+  "longestWaitPerQueue": [
+    {
+      "queue": "Appointments",
+      "waitSec": 558,
+      "time": "11:44 AM",
+      "name": "Pinky De Paz",
+      "waitLabel": "9 min 18 sec"
+    },
+    {
+      "queue": "General Enquiries",
+      "waitSec": 667,
+      "time": "1:06 PM",
+      "name": "Ambrosie Brassil",
+      "waitLabel": "11 min 7 sec"
+    },
+    {
+      "queue": "Health Professionals",
+      "waitSec": 0,
+      "time": null,
+      "name": null,
+      "waitLabel": "0 min 0 sec"
+    },
+    {
+      "queue": "Canberra Vasectomy",
+      "waitSec": 47,
+      "time": "12:11 PM",
+      "name": "Samantha Cooper",
+      "waitLabel": "0 min 47 sec"
+    }
+  ],
+  "inboundByStaff": [
+    {
+      "name": "Pinky De Paz",
+      "calls": 45,
+      "durationMins": 142
+    },
+    {
+      "name": "David Antioch",
+      "calls": 35,
+      "durationMins": 82
+    },
+    {
+      "name": "Jasmine Deery",
+      "calls": 34,
+      "durationMins": 72
+    },
+    {
+      "name": "Ambrosie Brassil",
+      "calls": 27,
+      "durationMins": 56
+    },
+    {
+      "name": "Samantha Cooper",
+      "calls": 26,
+      "durationMins": 61
+    },
+    {
+      "name": "Kiara Pfeffer",
+      "calls": 21,
+      "durationMins": 65
+    },
+    {
+      "name": "Lucinda Gonzalez",
+      "calls": 19,
+      "durationMins": 70
+    },
+    {
+      "name": "Emily Pettett",
+      "calls": 18,
+      "durationMins": 48
+    },
+    {
+      "name": "Shae Connors",
+      "calls": 3,
+      "durationMins": 7
+    },
+    {
+      "name": "Jessica Hinchy",
+      "calls": 3,
+      "durationMins": 10
+    },
+    {
+      "name": "Kate Chin",
+      "calls": 2,
+      "durationMins": 4
+    },
+    {
+      "name": "Crace - Rec 1",
+      "calls": 1,
+      "durationMins": 0
+    }
+  ],
+  "outboundByStaff": [],
+  "outboundOtherExtensionsTotal": 0,
+  "outboundOtherExtensions": [],
+  "outboundTenDayTrend": {
+    "totals": [
+      241,
+      287,
+      220,
+      275,
+      276,
+      279,
+      294,
+      256,
+      291,
+      0
+    ],
+    "labels": [
+      "Wed 25 Nov",
+      "Thu 26 Nov",
+      "Fri 27 Nov",
+      "Mon 30 Nov",
+      "Tue 1 Dec",
+      "Wed 2 Dec",
+      "Thu 3 Dec",
+      "Fri 4 Dec",
+      "Mon 7 Dec",
+      "Wed 9 Dec"
+    ]
+  },
+  "_source": "Deterministic parse of raw Telair PBX CSV exports, uploaded directly through the dashboard's Report Checklist page and run via scripts/parse_call_logs.py, chained against assets/data/reports/2026-12-07/call-logs.json."
+}
