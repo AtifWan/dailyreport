@@ -1,0 +1,153 @@
+{
+  "_source": "Carried forward from assets/data/reports/2026-12-09/leave.json by the Report Checklist's Generate button — same working week, only reportDate/reportTitle updated.",
+  "reportTitle": "Daily Operations Report - 10th December 2026",
+  "reportDate": "2026-12-10",
+  "weekStart": "2026-12-07",
+  "weekEnd": "2026-12-11",
+  "days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+  ],
+  "groups": [
+    {
+      "group": "Doctor",
+      "people": [
+        {
+          "name": "Krystel Chin",
+          "site": null,
+          "status": [
+            "leave",
+            "leave",
+            "leave",
+            "leave",
+            "leave"
+          ]
+        },
+        {
+          "name": "Tracy Fox",
+          "site": null,
+          "status": [
+            "leave",
+            "leave",
+            "leave",
+            "leave",
+            "leave"
+          ]
+        },
+        {
+          "name": "Mano Selvanathan",
+          "site": null,
+          "status": [
+            "leave",
+            "leave",
+            "leave",
+            "leave",
+            "leave"
+          ]
+        },
+        {
+          "name": "Somyata Jhorar",
+          "site": null,
+          "status": [
+            "leave",
+            "leave",
+            "leave",
+            "available",
+            "available"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Staff",
+      "people": [
+        {
+          "name": "Holly Archer",
+          "site": null,
+          "status": [
+            "leave",
+            "leave",
+            "leave",
+            "leave",
+            "available"
+          ]
+        },
+        {
+          "name": "Indiana Whitford",
+          "site": null,
+          "status": [
+            "leave",
+            "leave",
+            "leave",
+            "leave",
+            "leave"
+          ]
+        },
+        {
+          "name": "Frances Doble",
+          "site": null,
+          "status": [
+            "available",
+            "leave",
+            "available",
+            "available",
+            "available"
+          ]
+        },
+        {
+          "name": "Lilian Brewer",
+          "site": null,
+          "status": [
+            "available",
+            "available",
+            "available",
+            "leave",
+            "leave"
+          ]
+        },
+        {
+          "name": "Apurva Pathak",
+          "site": null,
+          "status": [
+            "available",
+            "available",
+            "available",
+            "leave",
+            "leave"
+          ]
+        }
+      ]
+    }
+  ],
+  "longTerm": [
+    {
+      "name": "Anna Lewis",
+      "note": "Maternity Leave",
+      "from": "2026-01-19",
+      "to": "2027-03-14"
+    },
+    {
+      "name": "Dr Michelle De Jesus",
+      "note": "Maternity Leave",
+      "from": "2026-09-21",
+      "to": "2027-07-02"
+    }
+  ],
+  "legend": [
+    {
+      "key": "leave",
+      "label": "On Leave"
+    },
+    {
+      "key": "available",
+      "label": "Available"
+    },
+    {
+      "key": "public_holiday",
+      "label": "Public Holiday"
+    }
+  ]
+}
