@@ -1,0 +1,202 @@
+{
+  "reportDate": "2026-12-11",
+  "realTimeQueues": [
+    {
+      "queue": "Requests",
+      "inQueue": 23,
+      "oldestDays": 7.69
+    },
+    {
+      "queue": "Documents",
+      "inQueue": 7,
+      "oldestDays": 0.65
+    },
+    {
+      "queue": "Medico-legal",
+      "inQueue": 8,
+      "oldestDays": 1.74
+    },
+    {
+      "queue": "File Transfer",
+      "inQueue": 1,
+      "oldestDays": 0.66
+    },
+    {
+      "queue": "Practice Finance",
+      "inQueue": 1,
+      "oldestDays": 3.99
+    },
+    {
+      "queue": "Unassigned",
+      "inQueue": 6,
+      "oldestDays": 0.59
+    },
+    {
+      "queue": "Finance",
+      "inQueue": 9,
+      "oldestDays": 0.75
+    },
+    {
+      "queue": "Escalation",
+      "inQueue": 3,
+      "oldestDays": 4.01
+    }
+  ],
+  "realTimeSummary": {
+    "inQueue": 58,
+    "oldestDays": 7.69
+  },
+  "contactsQueuedYesterday": [
+    {
+      "queue": "Unassigned",
+      "count": 36
+    },
+    {
+      "queue": "Documents",
+      "count": 27
+    },
+    {
+      "queue": "Finance",
+      "count": 2
+    },
+    {
+      "queue": "Requests",
+      "count": 1
+    }
+  ],
+  "contactsQueuedTenDayTrend": {
+    "totals": [
+      69,
+      46,
+      79,
+      75,
+      72,
+      47,
+      57,
+      104,
+      75,
+      66
+    ],
+    "labels": [
+      "Thu 26 Nov",
+      "Fri 27 Nov",
+      "Mon 30 Nov",
+      "Tue 1 Dec",
+      "Wed 2 Dec",
+      "Thu 3 Dec",
+      "Fri 4 Dec",
+      "Mon 7 Dec",
+      "Wed 9 Dec",
+      "Thu 10 Dec"
+    ]
+  },
+  "emailsHandledYesterday": [
+    {
+      "agent": "Chloey Leow",
+      "incoming": 63,
+      "outbound": 4,
+      "total": 67
+    },
+    {
+      "agent": "Jasmine Deery",
+      "incoming": 1,
+      "outbound": 0,
+      "total": 2
+    },
+    {
+      "agent": "Leh Peng Goh",
+      "incoming": 2,
+      "outbound": 0,
+      "total": 2
+    },
+    {
+      "agent": "Alexandra Cownie",
+      "incoming": 0,
+      "outbound": 1,
+      "total": 1
+    },
+    {
+      "agent": "Ambrosie Brassil",
+      "incoming": 0,
+      "outbound": 0,
+      "total": 0
+    },
+    {
+      "agent": "Emily Pettett",
+      "incoming": 0,
+      "outbound": 0,
+      "total": 0
+    },
+    {
+      "agent": "Jasmina Sodolovic",
+      "incoming": 0,
+      "outbound": 0,
+      "total": 0
+    }
+  ],
+  "_historicalDate": "2026-12-10",
+  "_unmatchedAgentNames": [],
+  "totalCasesToDate": {
+    "date": "2026-12-10",
+    "totalOverallCases": 13137,
+    "totalInProgress": 204,
+    "totalOpenCases": 63
+  },
+  "inProgressTenDayTrend": {
+    "labels": [
+      "Fri 27 Nov",
+      "Mon 30 Nov",
+      "Tue 1 Dec",
+      "Wed 2 Dec",
+      "Thu 3 Dec",
+      "Fri 4 Dec",
+      "Mon 7 Dec",
+      "Tue 8 Dec",
+      "Thu 10 Dec",
+      "Fri 11 Dec"
+    ],
+    "totals": [
+      163,
+      164,
+      168,
+      171,
+      180,
+      183,
+      192,
+      202,
+      196,
+      204
+    ]
+  },
+  "openCasesTenDayTrend": {
+    "labels": [
+      "Fri 27 Nov",
+      "Mon 30 Nov",
+      "Tue 1 Dec",
+      "Wed 2 Dec",
+      "Thu 3 Dec",
+      "Fri 4 Dec",
+      "Mon 7 Dec",
+      "Tue 8 Dec",
+      "Thu 10 Dec",
+      "Fri 11 Dec"
+    ],
+    "totals": [
+      31,
+      54,
+      49,
+      40,
+      37,
+      46,
+      52,
+      57,
+      49,
+      63
+    ]
+  },
+  "_source": "Real-Time + two Historical Metrics Reports from Cloop's own raw CSV exports, uploaded directly through the dashboard's Report Checklist page, via scripts/parse_cloop.py. Total Cases to Date has no raw export and was typed in directly on the checklist page.",
+  "reportTitle": "Daily Operations Report - 10th December 2026",
+  "extractedAt": "2026-12-11T09:30:22.556369+11:00",
+  "extractedAtLabel": "9:30 AM, Friday 11 December 2026",
+  "_extractedAtNote": "No raw Cloop export carries its own exact extraction timestamp, and this file wasn't fetched via SharePoint. This is simply when the Report Checklist's Generate button was run, which may be later than when the files were actually exported from Cloop."
+}
