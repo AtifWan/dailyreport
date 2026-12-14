@@ -1,0 +1,575 @@
+{
+  "reportDate": "2026-12-14",
+  "summary": {
+    "totalInbound": 304,
+    "accepted": 257,
+    "missed": 47,
+    "acceptedPct": 85,
+    "missedPct": 15,
+    "totalOutbound": 108
+  },
+  "queueReport": [
+    {
+      "queue": "Appointments",
+      "accepted": 183,
+      "missed": 21
+    },
+    {
+      "queue": "General Enquiries",
+      "accepted": 74,
+      "missed": 26
+    },
+    {
+      "queue": "Health Professionals",
+      "accepted": 0,
+      "missed": 0
+    },
+    {
+      "queue": "Canberra Vasectomy",
+      "accepted": 0,
+      "missed": 0
+    }
+  ],
+  "grandTotal": {
+    "accepted": 257,
+    "missed": 47
+  },
+  "tenDayTrend": {
+    "accepted": [
+      256,
+      247,
+      244,
+      255,
+      215,
+      315,
+      234,
+      247,
+      178,
+      257
+    ],
+    "missed": [
+      38,
+      26,
+      34,
+      25,
+      29,
+      29,
+      39,
+      15,
+      11,
+      47
+    ],
+    "answerRatePct": [
+      87,
+      90,
+      88,
+      91,
+      88,
+      92,
+      86,
+      94,
+      94,
+      85
+    ],
+    "overallAvgWaitSec": [
+      44,
+      40,
+      34,
+      48,
+      62,
+      42,
+      54,
+      37,
+      44,
+      63
+    ],
+    "labels": [
+      "Mon 30 Nov",
+      "Tue 1 Dec",
+      "Wed 2 Dec",
+      "Thu 3 Dec",
+      "Fri 4 Dec",
+      "Mon 7 Dec",
+      "Wed 9 Dec",
+      "Thu 10 Dec",
+      "Fri 11 Dec",
+      "Mon 14 Dec"
+    ]
+  },
+  "queues": {
+    "Appointments": {
+      "accepted": [
+        156,
+        147,
+        154,
+        160,
+        130,
+        179,
+        136,
+        135,
+        104,
+        183
+      ],
+      "missed": [
+        17,
+        6,
+        12,
+        10,
+        19,
+        12,
+        16,
+        7,
+        3,
+        21
+      ],
+      "avgWaitSec": [
+        45,
+        34,
+        26,
+        45,
+        50,
+        40,
+        48,
+        36,
+        40,
+        61
+      ]
+    },
+    "General Enquiries": {
+      "accepted": [
+        94,
+        99,
+        85,
+        92,
+        84,
+        128,
+        94,
+        110,
+        72,
+        74
+      ],
+      "missed": [
+        21,
+        20,
+        22,
+        15,
+        10,
+        17,
+        23,
+        8,
+        7,
+        26
+      ],
+      "avgWaitSec": [
+        45,
+        48,
+        52,
+        53,
+        81,
+        44,
+        63,
+        40,
+        50,
+        69
+      ]
+    },
+    "Health Professionals": {
+      "accepted": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "missed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "avgWaitSec": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "Canberra Vasectomy": {
+      "accepted": [
+        6,
+        1,
+        2,
+        3,
+        0,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "missed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "avgWaitSec": [
+        9,
+        6,
+        22,
+        25,
+        0,
+        8,
+        47,
+        8,
+        26,
+        0
+      ]
+    }
+  },
+  "patientServiceKpi": {
+    "longestCallDurationSec": 701,
+    "longestCallAt": "10:16 AM",
+    "longestCallAgent": "Diana Saed",
+    "longestWaitingTimeSec": 719,
+    "longestWaitingAt": "1:46 PM",
+    "avgCallHandlingSec": 169
+  },
+  "longestWaitPerQueue": [
+    {
+      "queue": "Appointments",
+      "waitSec": 719,
+      "time": "1:46 PM",
+      "name": "Diana Saed",
+      "waitLabel": "11 min 59 sec"
+    },
+    {
+      "queue": "General Enquiries",
+      "waitSec": 495,
+      "time": "1:43 PM",
+      "name": "Jasmine Deery",
+      "waitLabel": "8 min 15 sec"
+    },
+    {
+      "queue": "Health Professionals",
+      "waitSec": 0,
+      "time": null,
+      "name": null,
+      "waitLabel": "0 min 0 sec"
+    },
+    {
+      "queue": "Canberra Vasectomy",
+      "waitSec": 0,
+      "time": null,
+      "name": null,
+      "waitLabel": "0 min 0 sec"
+    }
+  ],
+  "inboundByStaff": [
+    {
+      "name": "David Antioch",
+      "calls": 47,
+      "durationMins": 95
+    },
+    {
+      "name": "Lucinda Gonzalez",
+      "calls": 43,
+      "durationMins": 93
+    },
+    {
+      "name": "Diana Saed",
+      "calls": 37,
+      "durationMins": 198
+    },
+    {
+      "name": "Emily Pettett",
+      "calls": 31,
+      "durationMins": 71
+    },
+    {
+      "name": "De Ang Renfree",
+      "calls": 26,
+      "durationMins": 70
+    },
+    {
+      "name": "Blake Deery",
+      "calls": 18,
+      "durationMins": 62
+    },
+    {
+      "name": "Jasmine Deery",
+      "calls": 15,
+      "durationMins": 37
+    },
+    {
+      "name": "Pinky De Paz",
+      "calls": 14,
+      "durationMins": 39
+    },
+    {
+      "name": "Samantha Cooper",
+      "calls": 13,
+      "durationMins": 22
+    },
+    {
+      "name": "Shae Connors",
+      "calls": 9,
+      "durationMins": 26
+    },
+    {
+      "name": "Isaac Davis",
+      "calls": 3,
+      "durationMins": 9
+    },
+    {
+      "name": "Crace - Rec 1",
+      "calls": 1,
+      "durationMins": 1
+    }
+  ],
+  "outboundByStaff": [
+    {
+      "name": "De Ang Renfree",
+      "calls": 19,
+      "durationMins": 27
+    },
+    {
+      "name": "Pinky De Paz",
+      "calls": 18,
+      "durationMins": 11
+    },
+    {
+      "name": "Kiara Pfeffer",
+      "calls": 14,
+      "durationMins": 13
+    },
+    {
+      "name": "Samantha Cooper",
+      "calls": 11,
+      "durationMins": 8
+    },
+    {
+      "name": "Lucinda Gonzalez",
+      "calls": 10,
+      "durationMins": 8
+    },
+    {
+      "name": "Jasmine Deery",
+      "calls": 9,
+      "durationMins": 11
+    },
+    {
+      "name": "Diana Saed",
+      "calls": 8,
+      "durationMins": 6
+    },
+    {
+      "name": "David Antioch",
+      "calls": 7,
+      "durationMins": 6
+    },
+    {
+      "name": "Shae Connors",
+      "calls": 6,
+      "durationMins": 2
+    },
+    {
+      "name": "Lyneham - Rec 1",
+      "calls": 4,
+      "durationMins": 6
+    },
+    {
+      "name": "Emily Pettett",
+      "calls": 1,
+      "durationMins": 0
+    },
+    {
+      "name": "Isaac Davis",
+      "calls": 1,
+      "durationMins": 0
+    }
+  ],
+  "outboundOtherExtensionsTotal": 105,
+  "outboundOtherExtensions": [
+    {
+      "name": "Denman - Nurse",
+      "calls": 14,
+      "durationMins": 26
+    },
+    {
+      "name": "Will Fong",
+      "calls": 13,
+      "durationMins": 41
+    },
+    {
+      "name": "RM7 Dr Kathleen O'Brien",
+      "calls": 9,
+      "durationMins": 48
+    },
+    {
+      "name": "Sheahan R",
+      "calls": 7,
+      "durationMins": 31
+    },
+    {
+      "name": "Ian Chan/ Andrew Mitchell",
+      "calls": 5,
+      "durationMins": 25
+    },
+    {
+      "name": "(Unattributed)",
+      "calls": 5,
+      "durationMins": 12
+    },
+    {
+      "name": "Blake Deery",
+      "calls": 5,
+      "durationMins": 2
+    },
+    {
+      "name": "Joanna Lin/ Sandeep Pratap",
+      "calls": 4,
+      "durationMins": 27
+    },
+    {
+      "name": "Kristy Muir/ John Deery",
+      "calls": 4,
+      "durationMins": 27
+    },
+    {
+      "name": "Freya/Riana/John",
+      "calls": 4,
+      "durationMins": 19
+    },
+    {
+      "name": "Penny Gosling",
+      "calls": 4,
+      "durationMins": 10
+    },
+    {
+      "name": "Thinus",
+      "calls": 3,
+      "durationMins": 18
+    },
+    {
+      "name": "Jasmina Sodolovic",
+      "calls": 3,
+      "durationMins": 29
+    },
+    {
+      "name": "Janine Kelly",
+      "calls": 3,
+      "durationMins": 41
+    },
+    {
+      "name": "Vanessa Thorn",
+      "calls": 3,
+      "durationMins": 30
+    },
+    {
+      "name": "Denman Room 4",
+      "calls": 3,
+      "durationMins": 13
+    },
+    {
+      "name": "John Pyae",
+      "calls": 3,
+      "durationMins": 13
+    },
+    {
+      "name": "Micah Haly",
+      "calls": 3,
+      "durationMins": 2
+    },
+    {
+      "name": "Lisa Bron",
+      "calls": 2,
+      "durationMins": 4
+    },
+    {
+      "name": "RM9 Dr Elliott Missen",
+      "calls": 2,
+      "durationMins": 23
+    },
+    {
+      "name": "Krystle Chin",
+      "calls": 1,
+      "durationMins": 7
+    },
+    {
+      "name": "PM Alex Cownie",
+      "calls": 1,
+      "durationMins": 0
+    },
+    {
+      "name": "Crace Office",
+      "calls": 1,
+      "durationMins": 0
+    },
+    {
+      "name": "Nurse 4 (TR2)",
+      "calls": 1,
+      "durationMins": 1
+    },
+    {
+      "name": "Belinda",
+      "calls": 1,
+      "durationMins": 6
+    },
+    {
+      "name": "John Deery",
+      "calls": 1,
+      "durationMins": 6
+    }
+  ],
+  "outboundTenDayTrend": {
+    "totals": [
+      275,
+      276,
+      279,
+      294,
+      256,
+      291,
+      0,
+      223,
+      243,
+      213
+    ],
+    "labels": [
+      "Mon 30 Nov",
+      "Tue 1 Dec",
+      "Wed 2 Dec",
+      "Thu 3 Dec",
+      "Fri 4 Dec",
+      "Mon 7 Dec",
+      "Wed 9 Dec",
+      "Thu 10 Dec",
+      "Fri 11 Dec",
+      "Mon 14 Dec"
+    ]
+  },
+  "_source": "Deterministic parse of raw Telair PBX CSV exports, uploaded directly through the dashboard's Report Checklist page and run via scripts/parse_call_logs.py, chained against assets/data/reports/2026-12-11/call-logs.json."
+}
