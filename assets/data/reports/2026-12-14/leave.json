@@ -1,0 +1,186 @@
+{
+  "_source": "Entered directly through the Report Checklist page's Staff & Drs Leave weekly grid, saved straight from the website — no screenshot or PDF for this date.",
+  "reportTitle": "Daily Operations Report - 14th December 2026",
+  "reportDate": "2026-12-14",
+  "weekStart": "2026-12-14",
+  "weekEnd": "2026-12-18",
+  "days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+  ],
+  "groups": [
+    {
+      "group": "Doctor",
+      "people": [
+        {
+          "name": "Krystel Chin",
+          "site": null,
+          "status": [
+            "leave",
+            "leave",
+            "leave",
+            "leave",
+            "leave"
+          ]
+        },
+        {
+          "name": "Roslyn Mackenzie",
+          "site": null,
+          "status": [
+            "leave",
+            "leave",
+            "leave",
+            "leave",
+            "leave"
+          ]
+        },
+        {
+          "name": "Mano Selvanathan",
+          "site": null,
+          "status": [
+            "leave",
+            "leave",
+            "available",
+            "available",
+            "available"
+          ]
+        },
+        {
+          "name": "Ian Chan",
+          "site": null,
+          "status": [
+            "available",
+            "available",
+            "available",
+            "available",
+            "leave"
+          ]
+        },
+        {
+          "name": "Joanna Lin",
+          "site": null,
+          "status": [
+            "available",
+            "available",
+            "available",
+            "available",
+            "leave"
+          ]
+        },
+        {
+          "name": "Tracy Fox",
+          "site": null,
+          "status": [
+            "leave",
+            "leave",
+            "leave",
+            "leave",
+            "leave"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Staff",
+      "people": [
+        {
+          "name": "Indiana Whitford",
+          "site": null,
+          "status": [
+            "leave",
+            "leave",
+            "leave",
+            "leave",
+            "leave"
+          ]
+        },
+        {
+          "name": "Lilian Brewer",
+          "site": null,
+          "status": [
+            "leave",
+            "available",
+            "available",
+            "available",
+            "available"
+          ]
+        },
+        {
+          "name": "Anita Tammaro",
+          "site": null,
+          "status": [
+            "leave",
+            "available",
+            "available",
+            "available",
+            "available"
+          ]
+        },
+        {
+          "name": "Ambrosie Brassil",
+          "site": null,
+          "status": [
+            "leave",
+            "leave",
+            "leave",
+            "leave",
+            "leave"
+          ]
+        },
+        {
+          "name": "Sarah King",
+          "site": null,
+          "status": [
+            "leave",
+            "available",
+            "available",
+            "available",
+            "leave"
+          ]
+        },
+        {
+          "name": "Diana Saed",
+          "site": null,
+          "status": [
+            "available",
+            "available",
+            "available",
+            "leave",
+            "available"
+          ]
+        }
+      ]
+    }
+  ],
+  "longTerm": [
+    {
+      "name": "Anna Lewis",
+      "note": "Maternity Leave",
+      "from": "2026-01-19",
+      "to": "2027-03-14"
+    },
+    {
+      "name": "Dr Michelle De Jesus",
+      "note": "Maternity Leave",
+      "from": "2026-09-21",
+      "to": "2027-07-02"
+    }
+  ],
+  "legend": [
+    {
+      "key": "leave",
+      "label": "On Leave"
+    },
+    {
+      "key": "available",
+      "label": "Available"
+    },
+    {
+      "key": "public_holiday",
+      "label": "Public Holiday"
+    }
+  ]
+}
