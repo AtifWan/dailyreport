@@ -1,0 +1,201 @@
+{
+  "reportDate": "2026-12-15",
+  "realTimeQueues": [
+    {
+      "queue": "Medico-legal",
+      "inQueue": 1,
+      "oldestDays": 0.94
+    },
+    {
+      "queue": "Requests",
+      "inQueue": 35,
+      "oldestDays": 11.3
+    },
+    {
+      "queue": "Documents",
+      "inQueue": 2,
+      "oldestDays": 0.71
+    },
+    {
+      "queue": "File Transfer",
+      "inQueue": 1,
+      "oldestDays": 0.03
+    },
+    {
+      "queue": "Unassigned",
+      "inQueue": 9,
+      "oldestDays": 0.68
+    },
+    {
+      "queue": "Escalation",
+      "inQueue": 3,
+      "oldestDays": 8.01
+    },
+    {
+      "queue": "Practice Finance",
+      "inQueue": 2,
+      "oldestDays": 7.99
+    },
+    {
+      "queue": "Finance",
+      "inQueue": 7,
+      "oldestDays": 0.64
+    },
+    {
+      "queue": "Nursing",
+      "inQueue": 1,
+      "oldestDays": 0.95
+    }
+  ],
+  "realTimeSummary": {
+    "inQueue": 61,
+    "oldestDays": 11.3
+  },
+  "contactsQueuedYesterday": [
+    {
+      "queue": "Finance",
+      "count": 34
+    },
+    {
+      "queue": "Failed Communication",
+      "count": 31
+    },
+    {
+      "queue": "Documents",
+      "count": 28
+    },
+    {
+      "queue": "Unassigned",
+      "count": 28
+    },
+    {
+      "queue": "Medico-legal",
+      "count": 15
+    },
+    {
+      "queue": "File Transfer",
+      "count": 2
+    },
+    {
+      "queue": "Requests",
+      "count": 2
+    }
+  ],
+  "contactsQueuedTenDayTrend": {
+    "totals": [
+      79,
+      75,
+      72,
+      47,
+      57,
+      104,
+      75,
+      66,
+      56,
+      140
+    ],
+    "labels": [
+      "Mon 30 Nov",
+      "Tue 1 Dec",
+      "Wed 2 Dec",
+      "Thu 3 Dec",
+      "Fri 4 Dec",
+      "Mon 7 Dec",
+      "Wed 9 Dec",
+      "Thu 10 Dec",
+      "Fri 11 Dec",
+      "Mon 14 Dec"
+    ]
+  },
+  "emailsHandledYesterday": [
+    {
+      "agent": "Chloey Leow",
+      "incoming": 48,
+      "outbound": 9,
+      "total": 57
+    },
+    {
+      "agent": "Jasmina Sodolovic",
+      "incoming": 32,
+      "outbound": 1,
+      "total": 41
+    },
+    {
+      "agent": "Leh Peng Goh",
+      "incoming": 34,
+      "outbound": 2,
+      "total": 37
+    },
+    {
+      "agent": "Kiara Pfeffer",
+      "incoming": 26,
+      "outbound": 0,
+      "total": 27
+    }
+  ],
+  "_historicalDate": "2026-12-14",
+  "_unmatchedAgentNames": [],
+  "totalCasesToDate": {
+    "date": "2026-12-14",
+    "totalOverallCases": 13357,
+    "totalInProgress": 221,
+    "totalOpenCases": 66
+  },
+  "inProgressTenDayTrend": {
+    "labels": [
+      "Tue 1 Dec",
+      "Wed 2 Dec",
+      "Thu 3 Dec",
+      "Fri 4 Dec",
+      "Mon 7 Dec",
+      "Tue 8 Dec",
+      "Thu 10 Dec",
+      "Fri 11 Dec",
+      "Mon 14 Dec",
+      "Tue 15 Dec"
+    ],
+    "totals": [
+      168,
+      171,
+      180,
+      183,
+      192,
+      202,
+      196,
+      204,
+      221,
+      221
+    ]
+  },
+  "openCasesTenDayTrend": {
+    "labels": [
+      "Tue 1 Dec",
+      "Wed 2 Dec",
+      "Thu 3 Dec",
+      "Fri 4 Dec",
+      "Mon 7 Dec",
+      "Tue 8 Dec",
+      "Thu 10 Dec",
+      "Fri 11 Dec",
+      "Mon 14 Dec",
+      "Tue 15 Dec"
+    ],
+    "totals": [
+      49,
+      40,
+      37,
+      46,
+      52,
+      57,
+      49,
+      63,
+      80,
+      66
+    ]
+  },
+  "_source": "Real-Time + two Historical Metrics Reports from Cloop's own raw CSV exports, uploaded directly through the dashboard's Report Checklist page, via scripts/parse_cloop.py. Total Cases to Date has no raw export and was typed in directly on the checklist page.",
+  "reportTitle": "Daily Operations Report - 14th December 2026",
+  "extractedAt": "2026-12-15T09:37:34.761445+11:00",
+  "extractedAtLabel": "9:37 AM, Tuesday 15 December 2026",
+  "_extractedAtNote": "No raw Cloop export carries its own exact extraction timestamp, and this file wasn't fetched via SharePoint. This is simply when the Report Checklist's Generate button was run, which may be later than when the files were actually exported from Cloop."
+}
