@@ -6,7 +6,7 @@
     "missed": 47,
     "acceptedPct": 85,
     "missedPct": 15,
-    "totalOutbound": 108
+    "totalOutbound": 113
   },
   "queueReport": [
     {
@@ -397,6 +397,11 @@
       "durationMins": 2
     },
     {
+      "name": "Blake Deery",
+      "calls": 5,
+      "durationMins": 2
+    },
+    {
       "name": "Lyneham - Rec 1",
       "calls": 4,
       "durationMins": 6
@@ -412,7 +417,7 @@
       "durationMins": 0
     }
   ],
-  "outboundOtherExtensionsTotal": 105,
+  "outboundOtherExtensionsTotal": 100,
   "outboundOtherExtensions": [
     {
       "name": "Denman - Nurse",
@@ -443,11 +448,6 @@
       "name": "(Unattributed)",
       "calls": 5,
       "durationMins": 12
-    },
-    {
-      "name": "Blake Deery",
-      "calls": 5,
-      "durationMins": 2
     },
     {
       "name": "Joanna Lin/ Sandeep Pratap",
