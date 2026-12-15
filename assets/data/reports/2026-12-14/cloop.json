@@ -195,7 +195,7 @@
   },
   "_source": "Real-Time + two Historical Metrics Reports from Cloop's own raw CSV exports, uploaded directly through the dashboard's Report Checklist page, via scripts/parse_cloop.py. Total Cases to Date has no raw export and was typed in directly on the checklist page.",
   "reportTitle": "Daily Operations Report - 14th December 2026",
-  "extractedAt": "2026-12-15T09:37:34.761445+11:00",
-  "extractedAtLabel": "9:37 AM, Tuesday 15 December 2026",
+  "extractedAt": "2026-12-15T12:35:28.760903+11:00",
+  "extractedAtLabel": "12:35 PM, Tuesday 15 December 2026",
   "_extractedAtNote": "No raw Cloop export carries its own exact extraction timestamp, and this file wasn't fetched via SharePoint. This is simply when the Report Checklist's Generate button was run, which may be later than when the files were actually exported from Cloop."
 }
