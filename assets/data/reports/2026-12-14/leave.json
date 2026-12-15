@@ -151,6 +151,28 @@
             "leave",
             "available"
           ]
+        },
+        {
+          "name": "Joshua Saw",
+          "site": null,
+          "status": [
+            "leave",
+            "available",
+            "available",
+            "available",
+            "available"
+          ]
+        },
+        {
+          "name": "Aiden Chang",
+          "site": null,
+          "status": [
+            "leave",
+            "available",
+            "available",
+            "available",
+            "available"
+          ]
         }
       ]
     }
