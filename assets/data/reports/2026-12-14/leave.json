@@ -173,6 +173,28 @@
             "available",
             "available"
           ]
+        },
+        {
+          "name": "Leh Peng",
+          "site": null,
+          "status": [
+            "available",
+            "available",
+            "available",
+            "available",
+            "leave"
+          ]
+        },
+        {
+          "name": "Aman Singh",
+          "site": null,
+          "status": [
+            "available",
+            "available",
+            "available",
+            "available",
+            "leave"
+          ]
         }
       ]
     }
