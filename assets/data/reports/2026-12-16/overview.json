@@ -1,0 +1,136 @@
+{
+  "_source": "No source PDF for this date — assembled automatically by the website's Generate button from this date's own call-logs.json, cloop.json, tasks.json and leave.json (see each file's own _source for provenance). Built by deterministic rules in api/generate/report.py's build_overview_json, not a manual judgement pass; the cross-checks it runs (call-logs summary vs grandTotal, cloop emailsHandledYesterday per-agent totals) are documented in that function's own docstring.",
+  "report": {
+    "number": 378,
+    "date": "2026-12-16",
+    "weekday": "Wednesday",
+    "title": "Daily Operations Report - 16th December 2026"
+  },
+  "criticalTasks": {
+    "streaks": [
+      {
+        "name": "Crace",
+        "days": 1,
+        "onHalt": true,
+        "_carriedForward": true
+      },
+      {
+        "name": "Denman",
+        "days": 109,
+        "onHalt": true,
+        "longest": true,
+        "_carriedForward": true
+      },
+      {
+        "name": "Lyneham",
+        "days": 0,
+        "onHalt": true,
+        "_carriedForward": true
+      },
+      {
+        "name": "PST",
+        "days": 2,
+        "onHalt": false
+      },
+      {
+        "name": "Finance",
+        "days": 0,
+        "onHalt": false
+      }
+    ],
+    "longestStreak": {
+      "name": "Denman",
+      "days": 109,
+      "startDate": "2026-01-13"
+    },
+    "checklists": [
+      {
+        "name": "PST",
+        "completionPct": 100
+      },
+      {
+        "name": "Finance",
+        "completionPct": 88,
+        "incompleteCount": 1,
+        "incompleteExample": "Best Practice Online Medicare Claim"
+      }
+    ]
+  },
+  "callLogs": {
+    "totalInbound": 241,
+    "accepted": 215,
+    "acceptedPct": 89,
+    "missed": 26,
+    "missedPct": 11,
+    "totalOutbound": 166,
+    "topInboundAgent": {
+      "name": "Rebecca Quinn",
+      "calls": 71
+    },
+    "queueBreakdown": [
+      {
+        "queue": "Appointments",
+        "accepted": 127,
+        "missed": 8
+      },
+      {
+        "queue": "General Enquiries",
+        "accepted": 83,
+        "missed": 18
+      },
+      {
+        "queue": "Health Professionals",
+        "accepted": 0,
+        "missed": 0
+      },
+      {
+        "queue": "Canberra Vasectomy",
+        "accepted": 4,
+        "missed": 0
+      }
+    ]
+  },
+  "_topInboundAgentNote": "Rebecca Quinn tops the inboundByStaff table this date (71 calls). No PDF exists for this date to cross-check against.",
+  "_callLogsNote": "summary vs grandTotal carries a gap of 1 this date (summary: 215 accepted/26 missed, grandTotal: 214 accepted/26 missed) — likely one or more direct-line/individual-extension calls outside the four named queues, same quirk type documented on earlier dates, not a new anomaly.",
+  "cloop": {
+    "inQueue": 49,
+    "oldestDays": 10.02,
+    "contactsQueuedYesterday": 76,
+    "emailsHandledYesterday": 88,
+    "totalOverallCases": 13576,
+    "totalInProgress": 213,
+    "totalOpenCases": 59
+  },
+  "_cloopNote": "Cloop's Real-Time queue total (49) is down from the previous committed date's 50. totalOverallCases/InProgress/OpenCases (13576/213/59) were typed in through the website's Total Cases to Date form, not read from a PDF. emailsHandledYesterday's totals include a known recurring quirk — printed total vs incoming+outbound components doesn't quite add up for: Jasmina Sodolovic (off by 1) (same quirk type seen on earlier dates, not a new anomaly).",
+  "leave": {
+    "weekLabel": "14 December – 18 December 2026",
+    "doctorLinesOnLeave": 6,
+    "staffFullyOnLeave": 2,
+    "staffPartialLeave": 8,
+    "staffPartialLeaveNames": [
+      "Lilian Brewer",
+      "Anita Tammaro",
+      "Sarah King",
+      "Diana Saed",
+      "Joshua Saw",
+      "Aiden Chang",
+      "Leh Peng",
+      "Aman Singh"
+    ],
+    "longTerm": [
+      {
+        "name": "Anna Lewis",
+        "note": "Maternity Leave",
+        "from": "2026-01-19",
+        "to": "2027-03-14"
+      },
+      {
+        "name": "Dr Michelle De Jesus",
+        "note": "Maternity Leave",
+        "from": "2026-09-21",
+        "to": "2027-07-02"
+      }
+    ]
+  },
+  "_leaveNote": "As of today (Wednesday), 3 doctors (Krystel Chin, Roslyn Mackenzie and Tracy Fox) and 2 staff (Indiana Whitford and Ambrosie Brassil) are on leave; Mano Selvanathan, Ian Chan, Joanna Lin, Lilian Brewer, Anita Tammaro, Sarah King, Diana Saed, Joshua Saw, Aiden Chang, Leh Peng and Aman Singh are available today. doctorLinesOnLeave (6) counts every Doctor-group person listed this week with at least one leave day. This week's leave grid only lists people with at least one leave day, so these totals aren't directly comparable to a week where the full roster was listed."
+}
