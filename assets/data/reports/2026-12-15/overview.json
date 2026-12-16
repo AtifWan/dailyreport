@@ -106,14 +106,16 @@
     "weekLabel": "14 December – 18 December 2026",
     "doctorLinesOnLeave": 6,
     "staffFullyOnLeave": 2,
-    "staffPartialLeave": 6,
+    "staffPartialLeave": 8,
     "staffPartialLeaveNames": [
       "Lilian Brewer",
       "Anita Tammaro",
       "Sarah King",
       "Diana Saed",
       "Joshua Saw",
-      "Aiden Chang"
+      "Aiden Chang",
+      "Leh Peng",
+      "Aman Singh"
     ],
     "longTerm": [
       {
@@ -130,5 +132,5 @@
       }
     ]
   },
-  "_leaveNote": "As of today (Tuesday), 4 doctors (Krystel Chin, Roslyn Mackenzie, Mano Selvanathan and Tracy Fox) and 2 staff (Indiana Whitford and Ambrosie Brassil) are on leave; Ian Chan, Joanna Lin, Lilian Brewer, Anita Tammaro, Sarah King, Diana Saed, Joshua Saw and Aiden Chang are available today. doctorLinesOnLeave (6) counts every Doctor-group person listed this week with at least one leave day. This week's leave grid only lists people with at least one leave day, so these totals aren't directly comparable to a week where the full roster was listed."
+  "_leaveNote": "UPDATED 2026-12-16: this date's leave section was rebuilt to pick up the colleague's later edit to the roster (adding Leh Peng and Aman Singh, each with a Friday leave day) — see assets/data/reports/2026-12-14/leave.json's own _source. callLogs/cloop/tasks sections above are unaffected. As of today (Tuesday), 4 doctors (Krystel Chin, Roslyn Mackenzie, Mano Selvanathan and Tracy Fox) and 2 staff (Indiana Whitford and Ambrosie Brassil) are on leave; Ian Chan, Joanna Lin, Lilian Brewer, Anita Tammaro, Sarah King, Diana Saed, Joshua Saw, Aiden Chang, Leh Peng and Aman Singh are available today. doctorLinesOnLeave (6) counts every Doctor-group person listed this week with at least one leave day. This week's leave grid only lists people with at least one leave day, so these totals aren't directly comparable to a week where the full roster was listed."
 }

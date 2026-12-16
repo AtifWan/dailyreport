@@ -1,5 +1,5 @@
 {
-  "_source": "Carried forward from assets/data/reports/2026-12-14/leave.json by the Report Checklist's Generate button — same working week, only reportDate/reportTitle updated.",
+  "_source": "Carried forward from assets/data/reports/2026-12-14/leave.json by the Report Checklist's Generate button — same working week, only reportDate/reportTitle updated. UPDATED 2026-12-16: that carry-forward happened before a later colleague edit to 2026-12-14/leave.json (adding Leh Peng and Aman Singh, each with a Friday leave day) — re-synced here so this date's own Staff & Drs Leave page and overview match the current roster.",
   "reportTitle": "Daily Operations Report - 15th December 2026",
   "reportDate": "2026-12-15",
   "weekStart": "2026-12-14",
@@ -172,6 +172,28 @@
             "available",
             "available",
             "available"
+          ]
+        },
+        {
+          "name": "Leh Peng",
+          "site": null,
+          "status": [
+            "available",
+            "available",
+            "available",
+            "available",
+            "leave"
+          ]
+        },
+        {
+          "name": "Aman Singh",
+          "site": null,
+          "status": [
+            "available",
+            "available",
+            "available",
+            "available",
+            "leave"
           ]
         }
       ]
