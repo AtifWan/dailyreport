@@ -1,5 +1,5 @@
 {
-  "_comment": "The one manifest for historical reports. Add a folder + one entry here each time another day's PDF is processed — nothing else in the app changes.",
+  "_comment": "The one manifest for historical reports. Add a folder + one entry here each time another day's PDF is processed \u2014 nothing else in the app changes.",
   "dates": [
     "2026-06-22",
     "2026-06-23",
@@ -128,5 +128,5 @@
     "2026-12-21",
     "2026-12-22"
   ],
-  "latest": "2026-12-21"
+  "latest": "2026-12-22"
 }
